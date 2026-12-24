@@ -1,5 +1,67 @@
 [
   {
+    "id": "coljuegos_noticias-29e4b84a",
+    "detected_at": "2026-12-24T19:35:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Internal / Admin Notice",
+    "doc_number": null,
+    "title": "Horario 24 de diciembre 2026",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307441/horario-24-de-diciembre-2026/",
+    "impact_level": "info",
+    "confidence": 1.0,
+    "summary_en": "Coljuegos published an administrative notice informing citizens and operators that customer service hours on December 24, 2026, will run until 2:00 p.m.",
+    "summary_es": "Coljuegos publicó un aviso administrativo informando a la ciudadanía y operadores que el horario de atención al usuario el 24 de diciembre de 2026 será hasta las 2:00 p.m.",
+    "deadlines_en": "December 24, 2026",
+    "deadlines_es": "24 de diciembre de 2026",
+    "key_takeaways_en": [
+      "Customer service hours modified for December 24, 2026.",
+      "Operations close early at 2:00 p.m."
+    ],
+    "key_takeaways_es": [
+      "Horario de atención al usuario modificado para el 24 de diciembre de 2026.",
+      "El servicio cierra anticipadamente a las 2:00 p.m."
+    ],
+    "pdf_parsed": false,
+    "reason": "Internal agency administrative notice regarding operating hours, kept per strict instructions for agency notices.",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307441/horario-24-de-diciembre-2026/"
+  },
+  {
+    "id": "coljuegos_noticias-9e082a75",
+    "detected_at": "2026-12-24T19:35:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Resolución",
+    "doc_number": "Resolución 20260033774",
+    "title": "Operadores de juegos de suerte y azar localizados. Conozcan la Resolución 20260033774 del 22/12/2026",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307440/operadores-de-juegos-de-suerte-y-azar-localizados-conozcan-la-resolucion-20260033774-del-22122026/",
+    "impact_level": "high",
+    "confidence": 1.0,
+    "summary_en": "Coljuegos issued Resolution 20260033774 modifying the implementation deadlines for Stage II of reliability conditions for localized gaming machines (MET) and the comprehensive inventory update.",
+    "summary_es": "Coljuegos expidió la Resolución 20260033774 por la cual se modifican los plazos de implementación de la Etapa II de las condiciones de confiabilidad de las MET y de actualización integral del inventario.",
+    "deadlines_en": "December 22, 2026 (issuance date; specific deadlines modified within the resolution text)",
+    "deadlines_es": "22 de diciembre de 2026 (fecha de emisión; plazos específicos modificados en el texto de la resolución)",
+    "key_takeaways_en": [
+      "Modifies implementation timelines for Stage II MET reliability conditions.",
+      "Affects operators of localized gambling machines (juegos de suerte y azar localizados).",
+      "Updates requirements regarding the comprehensive inventory of machines."
+    ],
+    "key_takeaways_es": [
+      "Modifica los plazos de implementación para la Etapa II de las condiciones de confiabilidad de las MET.",
+      "Afecta a los operadores de juegos de suerte y azar localizados.",
+      "Actualiza los requerimientos relativos a la actualización integral del inventario de máquinas."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos resolution directly regulating localized gaming machines (MET) reliability conditions and inventory deadlines.",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307440/operadores-de-juegos-de-suerte-y-azar-localizados-conozcan-la-resolucion-20260033774-del-22122026/"
+  },
+  {
     "id": "coljuegos_resoluciones-met-stage2-draft",
     "detected_at": "2026-12-15T14:00:00+00:00",
     "source_id": "coljuegos_resoluciones",

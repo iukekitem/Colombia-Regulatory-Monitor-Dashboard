@@ -9,8 +9,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/documentos/200307/normatividad/",
       "status": "ok",
-      "last_checked": "2026-12-24T01:02:45+00:00",
-      "last_success": "2026-12-24T01:02:45+00:00",
+      "last_checked": "2026-12-24T19:35:00+00:00",
+      "last_success": "2026-12-24T19:35:00+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 14,
@@ -25,8 +25,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/publicaciones/300452/normatividad/index.php",
       "status": "ok",
-      "last_checked": "2026-12-24T01:02:45+00:00",
-      "last_success": "2026-12-24T01:02:45+00:00",
+      "last_checked": "2026-12-24T19:35:00+00:00",
+      "last_success": "2026-12-24T19:35:00+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 24,
@@ -41,8 +41,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/documentos/201317/resoluciones/",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:11+00:00",
-      "last_success": "2026-12-24T01:04:11+00:00",
+      "last_checked": "2026-12-24T19:35:00+00:00",
+      "last_success": "2026-12-24T19:35:00+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 14,
@@ -57,11 +57,11 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:11+00:00",
-      "last_success": "2026-12-24T01:04:11+00:00",
+      "last_checked": "2026-12-24T19:35:00+00:00",
+      "last_success": "2026-12-24T19:35:00+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 10,
+      "items_tracked": 12,
       "error_message": null
     },
     "cnjsa_disposiciones": {
@@ -73,11 +73,11 @@
       "type": "portal",
       "url": "https://cnjsa.coljuegos.gov.co/publicaciones/300680/disposiciones_generales_/",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:11+00:00",
-      "last_success": "2026-12-24T01:04:11+00:00",
+      "last_checked": "2026-12-24T19:36:48+00:00",
+      "last_success": "2026-12-24T19:36:48+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 21,
+      "items_tracked": 30,
       "error_message": null
     },
     "minhacienda_decretos": {
@@ -89,12 +89,12 @@
       "type": "portal",
       "url": "https://www.minhacienda.gov.co/decretos-2026",
       "status": "warning",
-      "last_checked": "2026-12-24T01:04:11+00:00",
-      "last_success": "2026-12-24T01:04:11+00:00",
+      "last_checked": "2026-12-24T19:36:55+00:00",
+      "last_success": "2026-12-24T19:36:55+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 12,
-      "error_message": "Direct fetch failed (None); RSS fallback initialized (12 existing items indexed)."
+      "items_tracked": 14,
+      "error_message": "Direct fetch skipped (JS-only portal (0 static links extracted)); covered via Google News RSS + Gemini fallback."
     },
     "uiaf_cnjsa": {
       "source_id": "uiaf_cnjsa",
@@ -105,8 +105,8 @@
       "type": "portal",
       "url": "https://www.uiaf.gov.co/sector/cnjsa",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:12+00:00",
-      "last_success": "2026-12-24T01:04:12+00:00",
+      "last_checked": "2026-12-24T19:36:56+00:00",
+      "last_success": "2026-12-24T19:36:56+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 10,
@@ -121,8 +121,8 @@
       "type": "portal",
       "url": "https://www.uiaf.gov.co/normativa-2",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:12+00:00",
-      "last_success": "2026-12-24T01:04:12+00:00",
+      "last_checked": "2026-12-24T19:36:56+00:00",
+      "last_success": "2026-12-24T19:36:56+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 90,
@@ -137,12 +137,12 @@
       "type": "portal",
       "url": "https://www.imprenta.gov.co/diario-oficial",
       "status": "warning",
-      "last_checked": "2026-12-24T01:04:12+00:00",
-      "last_success": "2026-12-24T01:04:12+00:00",
+      "last_checked": "2026-12-24T19:36:56+00:00",
+      "last_success": "2026-12-24T19:36:56+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 12,
-      "error_message": "Direct fetch failed (None); RSS fallback initialized (12 existing items indexed)."
+      "items_tracked": 14,
+      "error_message": "Direct fetch skipped (JS-only portal (0 static links extracted)); covered via Google News RSS + Gemini fallback."
     },
     "suin_juriscol": {
       "source_id": "suin_juriscol",
@@ -153,12 +153,12 @@
       "type": "portal",
       "url": "https://www.suin-juriscol.gov.co/",
       "status": "warning",
-      "last_checked": "2026-12-24T01:04:15+00:00",
-      "last_success": "2026-12-24T01:04:15+00:00",
+      "last_checked": "2026-12-24T19:36:59+00:00",
+      "last_success": "2026-12-24T19:36:59+00:00",
       "http_status": null,
       "ssl_fallback_used": true,
-      "items_tracked": 12,
-      "error_message": "Direct fetch failed (HTTP error: Server disconnected without sending a response.); RSS fallback initialized (12 existing items indexed)."
+      "items_tracked": 14,
+      "error_message": "Direct fetch skipped (HTTP error: Server disconnected without sending a response.); covered via Google News RSS + Gemini fallback."
     },
     "funcion_publica_gestor": {
       "source_id": "funcion_publica_gestor",
@@ -169,8 +169,8 @@
       "type": "portal",
       "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:18+00:00",
-      "last_success": "2026-12-24T01:04:18+00:00",
+      "last_checked": "2026-12-24T19:37:02+00:00",
+      "last_success": "2026-12-24T19:37:02+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 26,
@@ -185,11 +185,11 @@
       "type": "web_search",
       "url": "https://www.mundovideo.com.co/",
       "status": "ok",
-      "last_checked": "2026-12-24T01:04:18+00:00",
-      "last_success": "2026-12-24T01:04:18+00:00",
+      "last_checked": "2026-12-24T19:37:02+00:00",
+      "last_success": "2026-12-24T19:37:02+00:00",
       "http_status": null,
       "ssl_fallback_used": false,
-      "items_tracked": 12,
+      "items_tracked": 19,
       "error_message": null
     }
   },
@@ -262,7 +262,9 @@
       "link:https://www.coljuegos.gov.co/publicaciones/307432/proyecto-de-resolucion-abierto-a-comentarios/": "9da2577fa0c1b1d1",
       "link:https://www.coljuegos.gov.co/publicaciones/307429/abierto-a-comentarios-proyecto-de-acuerdo-por-el-cual-se-modifica-el-acuerdo-03-de-2026-que-sustituye-el-titulo-2---jsa-modalidad-novedoso-de-tipo-loto-en-linea-denominado-baloto-/": "77d5e21b419aad7f",
       "link:https://www.coljuegos.gov.co/publicaciones/307430/va-a-apostar-en-linea-conozca-los-portales-autorizados-por-coljuegos-y-evite-fraudes/": "7dcf9976fbefcdf7",
-      "link:https://www.coljuegos.gov.co/publicaciones/307428/dr-jose-andres-caballero-lopera-presidente-e-de-coljuegos/": "371455fbc3ae5ca0"
+      "link:https://www.coljuegos.gov.co/publicaciones/307428/dr-jose-andres-caballero-lopera-presidente-e-de-coljuegos/": "371455fbc3ae5ca0",
+      "link:https://www.coljuegos.gov.co/publicaciones/307440/operadores-de-juegos-de-suerte-y-azar-localizados-conozcan-la-resolucion-20260033774-del-22122026/": "3b80f539ae0a3281",
+      "link:https://www.coljuegos.gov.co/publicaciones/307441/horario-24-de-diciembre-2026/": "0ffaa7347ccb67c2"
     },
     "cnjsa_disposiciones": {
       "link:https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fcnjsa.coljuegos.gov.co%2Fpublicaciones%2F300680%2Fdisposiciones_generales_%2F": "66c2acb612d2f761",
@@ -285,7 +287,16 @@
       "link:https://cnjsa.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=292068": "f2b9b88ded5d04b9",
       "link:https://cnjsa.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=292027": "f732c09b2d78cad5",
       "link:https://cnjsa.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=289194": "ccd8ee4ac697ba39",
-      "link:https://cnjsa.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=289203&pdf=1": "e26643be00b18f49"
+      "link:https://cnjsa.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=289203&pdf=1": "e26643be00b18f49",
+      "link:https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.coljuegos.gov.co%2Fpublicaciones%2F300680%2Fdisposiciones_generales_%2F": "81f546b76caf18fb",
+      "link:https://twitter.com/intent/tweet?url=http%3A%2F%2Fwww.coljuegos.gov.co%2Fpublicaciones%2F300680%2Fdisposiciones_generales_%2F": "45e3dfee20767cd5",
+      "link:https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fwww.coljuegos.gov.co%2Fpublicaciones%2F300680%2Fdisposiciones_generales_%2F": "3b37132958b08431",
+      "link:whatsapp://send?text=http%3A%2F%2Fwww.coljuegos.gov.co%2Fpublicaciones%2F300680%2Fdisposiciones_generales_%2F": "36bfe4a110817476",
+      "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=298993": "c724a335182b50b4",
+      "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=292068": "6a884f858765f0dd",
+      "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=292027": "e8dbfcbcc260ec12",
+      "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=289194": "02aa72eae9ac71b9",
+      "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=289203&pdf=1": "69df31c80f1946c8"
     },
     "minhacienda_decretos": {},
     "uiaf_cnjsa": {
@@ -435,7 +446,9 @@
       "019434c8f6662cb5",
       "b67f77cfb80e5cb9",
       "e9f27a4ab51ff8f5",
-      "6dfd0951a6a97fb1"
+      "6dfd0951a6a97fb1",
+      "15ef6fc4ea481e59",
+      "85a84d3219cd9185"
     ],
     "imprenta_diario_oficial": [
       "0cabe0bce9a72905",
@@ -449,7 +462,9 @@
       "019434c8f6662cb5",
       "b67f77cfb80e5cb9",
       "e9f27a4ab51ff8f5",
-      "6dfd0951a6a97fb1"
+      "6dfd0951a6a97fb1",
+      "15ef6fc4ea481e59",
+      "85a84d3219cd9185"
     ],
     "suin_juriscol": [
       "0cabe0bce9a72905",
@@ -463,7 +478,9 @@
       "f0ae2ef92fb35908",
       "b67f77cfb80e5cb9",
       "e9f27a4ab51ff8f5",
-      "6dfd0951a6a97fb1"
+      "6dfd0951a6a97fb1",
+      "15ef6fc4ea481e59",
+      "85a84d3219cd9185"
     ],
     "colombia_gaming_news_search": [
       "db994cf9828000bb",
@@ -477,7 +494,14 @@
       "daed89e46225b7b1",
       "85a84d3219cd9185",
       "c8657b3be2f8e7da",
-      "b001b79e266af9ae"
+      "b001b79e266af9ae",
+      "6ce7d44a575f1312",
+      "e34c4f3257ca2323",
+      "f09d8b5510a282be",
+      "f0ca7119932a319a",
+      "ba8d6fe891696360",
+      "56062e27f08a49fe",
+      "a463af68cc89098c"
     ]
   }
 }
