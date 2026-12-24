@@ -1,0 +1,66 @@
+[
+  {
+    "id": "coljuegos_resoluciones-met-stage2-draft",
+    "detected_at": "2026-12-15T14:00:00+00:00",
+    "source_id": "coljuegos_resoluciones",
+    "source_name": "Coljuegos — Resolutions Repository",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Proyecto / Draft",
+    "doc_number": "Proyecto Resolución — Etapa II MET (modif. Res. 20211200034224)",
+    "title": "Draft Resolution — Postponement of MET Stage II Reliability & Inventory Deadlines (Aug 1, 2027)",
+    "url": "https://www.mundovideo.com.co/coljuegoseice/coljuegos-propone-aplazar-la-etapa-ii-de-confiabilidad-hasta-agosto-de-2027-proyecto-abierto-a-comentarios/",
+    "impact_level": "medium",
+    "confidence": 1.0,
+    "summary_en": "Six-article Coljuegos draft resolution amending Resolución 20211200034224 (as modified by Resolución 20260006744) to postpone Stage II (Etapa II) reliability requirements for electronic gaming machines (MET) to August 1, 2027 and MET inventory validation to July 31, 2027.",
+    "summary_es": "Proyecto de resolución de seis artículos de Coljuegos que modifica la Resolución 20211200034224 (modificada por Res. 20260006744) para aplazar la Etapa II de confiabilidad para Máquinas Electrónicas Tragamonedas (MET) al 1 de agosto de 2027 y la validación de inventarios al 31 de julio de 2027.",
+    "deadlines_en": "Public comments closed Dec 20, 2026 (awaiting final issuance); Proposed MET Inventory deadline: July 31, 2027; Proposed Stage II deadline: August 1, 2027; Stage III remains Jan 1, 2032.",
+    "deadlines_es": "Comentarios cerrados el 20 dic 2026 (pendiente expedición final); Plazo inventario MET propuesto: 31 jul 2027; Etapa II propuesta: 1 ago 2027; Etapa III permanece 1 ene 2032.",
+    "key_takeaways_en": [
+      "Proposes extending MET Stage II reliability compliance to August 1, 2027 and full MET inventory validation to July 31, 2027.",
+      "Proprietary digital protocol, electronic/digital meters, transmission of 10 additional meters, Stage I, and SCLM+ online connectivity remain mandatory.",
+      "Stage III (Etapa III) remains unchanged at January 1, 2032; awaiting final signed resolution in the Diario Oficial."
+    ],
+    "key_takeaways_es": [
+      "Propone aplazar la Etapa II de confiabilidad MET al 1 de agosto de 2027 y la validación de inventarios MET al 31 de julio de 2027.",
+      "Siguen siendo obligatorios el protocolo digital propietario, contadores electrónicos, transmisión de 10 contadores adicionales, Etapa I y conectividad SCLM+.",
+      "La Etapa III permanece sin cambios al 1 de enero de 2032; pendiente de publicación final en el Diario Oficial."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos draft resolution directly affecting MET Stage II technical certification and inventory compliance deadlines.",
+    "item_key": "link:https://www.mundovideo.com.co/coljuegoseice/coljuegos-propone-aplazar-la-etapa-ii-de-confiabilidad-hasta-agosto-de-2027-proyecto-abierto-a-comentarios/"
+  },
+  {
+    "id": "coljuegos_normatividad-baloto-acuerdo3-draft",
+    "detected_at": "2026-12-11T14:00:00+00:00",
+    "source_id": "coljuegos_normatividad",
+    "source_name": "Coljuegos — Normatividad Repository",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Proyecto / Draft",
+    "doc_number": "Proyecto Modif. Acuerdo 03 / Reglamento Baloto",
+    "title": "Draft Agreement — Modification to Baloto Game Regulation (PROYECTO_MODIFIC_1_REGLAMENTO_BALOTO_JD_02_12_2026.pdf)",
+    "url": "https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=311969&id_comunidad=portal",
+    "impact_level": "medium",
+    "confidence": 1.0,
+    "summary_en": "Draft agreement uploaded to the Coljuegos Normatividad repository proposing modifications to Acuerdo 03 de 2026 (Title 2 of Acuerdo 08 de 2020) governing the Baloto game regulation. Awaiting final enactment.",
+    "summary_es": "Proyecto de acuerdo publicado en el repositorio de Normatividad de Coljuegos que propone modificaciones al Acuerdo 03 de 2026 (Título 2 del Acuerdo 08 de 2020) sobre el Reglamento del juego Baloto. Pendiente de expedición final.",
+    "deadlines_en": "Draft stage (uploaded Dec 10–11, 2026); monitoring Diario Oficial & Coljuegos for final enactment.",
+    "deadlines_es": "En etapa de proyecto (cargado 10–11 dic 2026); monitoreando Diario Oficial y Coljuegos para expedición final.",
+    "key_takeaways_en": [
+      "Modifies Acuerdo 03 de 2026 / Title 2 of Acuerdo 08 de 2020 (Reglamento Baloto).",
+      "Published as PROYECTO_MODIFIC_1_REGLAMENTO_BALOTO_JD_02_12_2026.pdf on Coljuegos Normatividad.",
+      "Remains a draft awaiting final Board enactment and Diario Oficial publication."
+    ],
+    "key_takeaways_es": [
+      "Modifica el Acuerdo 03 de 2026 / Título 2 del Acuerdo 08 de 2020 (Reglamento Baloto).",
+      "Publicado como PROYECTO_MODIFIC_1_REGLAMENTO_BALOTO_JD_02_12_2026.pdf en Normatividad de Coljuegos.",
+      "Permanece como proyecto a la espera de expedición final y publicación en el Diario Oficial."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos draft agreement modifying Baloto game regulation.",
+    "item_key": "link:https://www.coljuegos.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=311969&id_comunidad=portal"
+  }
+]

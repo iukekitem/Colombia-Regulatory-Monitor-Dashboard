@@ -1,0 +1,170 @@
+# Colombia iGaming, Landbased & Territorial Lottery Regulatory Monitoring Sources
+# All sources are scanned daily (~08:23 COT / 13:23 UTC).
+# schedule:
+#   daily  -> Core Gaming Regulators (Coljuegos & CNJSA)
+#   weekly -> Ministry, AML/CFT (UIAF), Official Gazettes & Industry RSS Sweep (also scanned daily)
+
+sources:
+  # ============================================================================
+  # CORE GAMING REGULATORS — COLJUEGOS & CNJSA
+  # ============================================================================
+  - id: coljuegos_normatividad
+    name: "Coljuegos — Normatividad Repository"
+    jurisdiction: "National · Coljuegos"
+    agency: "Coljuegos"
+    schedule: "daily"
+    type: "portal"
+    url: "https://www.coljuegos.gov.co/documentos/200307/normatividad/"
+    content_selectors:
+      - "main"
+      - "#content"
+      - ".contenido"
+      - "article"
+    notes: "Primary Coljuegos repository for acuerdos, resolutions, technical standards, and draft regulations (proyectos)."
+
+  - id: coljuegos_normatividad_index
+    name: "Coljuegos — Normatividad Index"
+    jurisdiction: "National · Coljuegos"
+    agency: "Coljuegos"
+    schedule: "daily"
+    type: "portal"
+    url: "https://www.coljuegos.gov.co/publicaciones/300452/normatividad/index.php"
+    content_selectors:
+      - "main"
+      - "#content"
+      - ".contenido"
+      - "article"
+    notes: "Coljuegos structured legal index for online gaming (juegos operados por internet), localized METs, and novel games."
+
+  - id: coljuegos_resoluciones
+    name: "Coljuegos — Resolutions Repository"
+    jurisdiction: "National · Coljuegos"
+    agency: "Coljuegos"
+    schedule: "daily"
+    type: "portal"
+    url: "https://www.coljuegos.gov.co/documentos/201317/resoluciones/"
+    content_selectors:
+      - "main"
+      - "#content"
+      - ".contenido"
+      - "article"
+    notes: "Official Coljuegos technical and administrative resolutions (MET reliability, SCLM+, online gaming)."
+
+  - id: coljuegos_noticias
+    name: "Coljuegos — Official News & Draft Announcements"
+    jurisdiction: "National · Coljuegos"
+    agency: "Coljuegos"
+    schedule: "daily"
+    type: "portal"
+    url: "https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007"
+    content_selectors:
+      - "main"
+      - "#content"
+      - ".contenido"
+      - "article"
+    notes: "Coljuegos announcements including public comment windows for draft resolutions and acuerdos."
+
+  - id: cnjsa_disposiciones
+    name: "CNJSA — Disposiciones Generales (Territorial Games)"
+    jurisdiction: "Territorial · CNJSA"
+    agency: "CNJSA"
+    schedule: "daily"
+    type: "portal"
+    url: "https://cnjsa.coljuegos.gov.co/publicaciones/300680/disposiciones_generales_/"
+    content_selectors:
+      - "main"
+      - "#content"
+      - ".contenido"
+      - "article"
+    notes: "National Council of Games of Chance (CNJSA) acuerdos for territorial lotteries, Chance, and Raspa & Listo."
+
+  # ============================================================================
+  # MINISTRY, AML/CFT (UIAF), OFFICIAL GAZETTES & INDUSTRY RSS SWEEP
+  # ============================================================================
+  - id: minhacienda_decretos
+    name: "Ministerio de Hacienda — Decretos"
+    jurisdiction: "National · MinHacienda"
+    agency: "Ministerio de Hacienda y Crédito Público"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.minhacienda.gov.co/decretos-2026"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "Multi-sector portal (keyword-filtered): national decrees affecting Coljuegos, gaming taxes (IVA), or Ley 643."
+
+  - id: uiaf_cnjsa
+    name: "UIAF — CNJSA Reporting Sector (AML/CFT)"
+    jurisdiction: "AML/CFT · UIAF"
+    agency: "UIAF"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.uiaf.gov.co/sector/cnjsa"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "UIAF AML/CFT (SARLAFT / LA-FT-FPADM / SIREL) reporting obligations for gaming and territorial lottery operators."
+
+  - id: uiaf_normativa
+    name: "UIAF — Normativa General (AML/CFT)"
+    jurisdiction: "AML/CFT · UIAF"
+    agency: "UIAF"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.uiaf.gov.co/normativa-2"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "Multi-sector UIAF AML/CFT circulars and resolutions (auto-falls back to RSS + Gemini if direct access is blocked)."
+
+  - id: imprenta_diario_oficial
+    name: "Imprenta Nacional — Diario Oficial"
+    jurisdiction: "Official Gazette"
+    agency: "Imprenta Nacional de Colombia"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.imprenta.gov.co/diario-oficial"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "Official Gazette of Colombia for enacted laws, decrees, Coljuegos resolutions, and CNJSA acuerdos."
+
+  - id: suin_juriscol
+    name: "SUIN-Juriscol — Statutory Repository"
+    jurisdiction: "Official Gazette"
+    agency: "Ministerio de Justicia (SUIN-Juriscol)"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.suin-juriscol.gov.co/"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "Colombian statutory repository (keyword-filtered for gaming/Coljuegos/CNJSA norms)."
+
+  - id: funcion_publica_gestor
+    name: "Función Pública — Gestor Normativo"
+    jurisdiction: "Official Gazette"
+    agency: "Función Pública"
+    schedule: "weekly"
+    type: "portal"
+    url: "https://www.funcionpublica.gov.co/eva/gestornormativo/"
+    content_selectors:
+      - "main"
+      - "#content"
+      - "article"
+    notes: "National normative database (auto-falls back to RSS + Gemini if direct access is blocked)."
+
+  - id: colombia_gaming_news_search
+    name: "Colombia Gaming & Gazette Sweep (Coljuegos / CNJSA / MundoVideo / Yogonet)"
+    jurisdiction: "National · News & Gazette"
+    agency: "Coljuegos / CNJSA / Diario Oficial / Industry Press"
+    schedule: "weekly"
+    type: "web_search"
+    url: "https://www.mundovideo.com.co/"
+    search_query: '(Coljuegos OR CNJSA OR "juegos de suerte y azar" OR "juegos operados por internet" OR "máquinas electrónicas tragamonedas" OR Baloto) (resolución OR acuerdo OR proyecto OR decreto OR "Diario Oficial" OR SARLAFT OR UIAF OR SCLM OR confiabilidad) Colombia'
+    notes: "Automated Google News RSS sweep filtered by Gemini AI covering Coljuegos/CNJSA drafts, Diario Oficial publications, MundoVideo, and Yogonet."
