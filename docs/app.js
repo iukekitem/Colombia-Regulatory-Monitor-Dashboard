@@ -31,9 +31,9 @@
       statusWarning: "Warning / Fallback",
       statusError: "Error",
       statusPending: "Pending",
-      fallbackTitle: "Automatic Google News RSS + Gemini Fallback for Restricted Portals",
+      fallbackTitle: "Live Coverage Across Coljuegos, CNJSA, UIAF & Diario Oficial",
       fallbackDesc:
-        "Some Colombian government portals (such as UIAF Normativa or Función Pública) may restrict automated cloud requests or render via JavaScript. Whenever direct extraction is unavailable, this monitor automatically runs a targeted Google News RSS + Gemini AI sweep for that agency—alongside our dedicated Coljuegos/CNJSA/MundoVideo/Yogonet sweep—ensuring continuous coverage.",
+        "Monitors national gaming regulations, resolutions, and AML rules directly across Coljuegos, CNJSA, UIAF Normativa, Función Pública, and the Diario Oficial. Whenever a restricted or JS-rendered portal is unreachable, the monitor automatically runs a targeted Google News RSS + Gemini AI sweep for that agency—alongside our dedicated industry sweep—ensuring continuous coverage.",
       colStatus: "Status",
       colSource: "Source",
       colJurisdiction: "Scope",
@@ -109,9 +109,9 @@
       statusWarning: "Aviso / Fallback",
       statusError: "Error",
       statusPending: "Pendiente",
-      fallbackTitle: "Fallback Automático vía Google News RSS + Gemini para Portales Restringidos",
+      fallbackTitle: "Cobertura en Vivo en Coljuegos, CNJSA, UIAF y Diario Oficial",
       fallbackDesc:
-        "Algunos portales gubernamentales de Colombia (como UIAF Normativa o Función Pública) pueden restringir accesos automatizados o renderizar mediante JavaScript. Cuando el acceso directo no está disponible, el monitor ejecuta automáticamente una búsqueda en Google News RSS filtrada por Gemini AI para esa entidad, garantizando cobertura continua.",
+        "Monitorea resoluciones, acuerdos y normativas antilavado directamente en Coljuegos, CNJSA, UIAF Normativa, Función Pública y el Diario Oficial. Cuando un portal restringido o renderizado en JavaScript no está disponible, el monitor ejecuta automáticamente una búsqueda en Google News RSS filtrada por Gemini AI para esa entidad, garantizando cobertura continua.",
       colStatus: "Estado",
       colSource: "Fuente",
       colJurisdiction: "Ámbito",
