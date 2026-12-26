@@ -10,7 +10,7 @@
       kpiNoiseMeta: "Filtered by 3-layer AI gate",
       kpiLastRun: "Last Automated Run",
       kpiHoursSaved: "Est. Time Saved",
-      hoursSavedMeta: (runs, dailyHrs) => `${runs} run(s) · ~${dailyHrs} hrs/day + 45m/PDF`,
+      hoursSavedMeta: (runs, dailyHrs) => `${runs} run(s) · ~${dailyHrs} hrs/day + 60m/PDF`,
       hoursUnit: "hrs",
       minsUnit: "min",
       tabUpdates: "Verified Updates",
@@ -88,7 +88,7 @@
       kpiNoiseMeta: "Filtrados por IA en 3 capas",
       kpiLastRun: "Última Ejecución",
       kpiHoursSaved: "Tiempo Ahorrado Est.",
-      hoursSavedMeta: (runs, dailyHrs) => `${runs} ejecución(es) · ~${dailyHrs} h/día + 45m/PDF`,
+      hoursSavedMeta: (runs, dailyHrs) => `${runs} ejecución(es) · ~${dailyHrs} h/día + 60m/PDF`,
       hoursUnit: "h",
       minsUnit: "min",
       tabUpdates: "Actualizaciones Verificadas",
@@ -286,8 +286,8 @@
       (acc, r) =>
         acc +
         (r.sources_checked || 0) * 5 +
-        (r.noise_filtered_out || 0) * 2 +
-        (r.verified_updates || 0) * 45,
+        (r.noise_filtered_out || 0) * 3 +
+        (r.verified_updates || 0) * 60,
       0
     );
     const dailyHrs = ((state.sources.length * 5) / 60).toFixed(1);
