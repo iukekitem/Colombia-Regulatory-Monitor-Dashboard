@@ -55,7 +55,7 @@
       "agency": "Coljuegos",
       "schedule": "daily",
       "type": "portal",
-      "url": "https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007",
+      "url": "https://www.coljuegos.gov.co/publicaciones/noticias/index.php",
       "status": "ok",
       "last_checked": "2026-12-27T18:30:24+00:00",
       "last_success": "2026-12-27T18:30:24+00:00",

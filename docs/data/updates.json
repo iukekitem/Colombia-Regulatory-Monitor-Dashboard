@@ -1,35 +1,5 @@
 [
   {
-    "id": "coljuegos_noticias-29e4b84a",
-    "detected_at": "2026-12-24T19:35:00+00:00",
-    "source_id": "coljuegos_noticias",
-    "source_name": "Coljuegos — Official News & Draft Announcements",
-    "jurisdiction": "National · Coljuegos",
-    "agency": "Coljuegos",
-    "schedule": "daily",
-    "category": "Internal / Admin Notice",
-    "doc_number": null,
-    "title": "Horario 24 de diciembre 2026",
-    "url": "https://www.coljuegos.gov.co/publicaciones/307441/horario-24-de-diciembre-2026/",
-    "impact_level": "info",
-    "confidence": 1.0,
-    "summary_en": "Coljuegos published an administrative notice informing citizens and operators that customer service hours on December 24, 2026, will run until 2:00 p.m.",
-    "summary_es": "Coljuegos publicó un aviso administrativo informando a la ciudadanía y operadores que el horario de atención al usuario el 24 de diciembre de 2026 será hasta las 2:00 p.m.",
-    "deadlines_en": "December 24, 2026",
-    "deadlines_es": "24 de diciembre de 2026",
-    "key_takeaways_en": [
-      "Customer service hours modified for December 24, 2026.",
-      "Operations close early at 2:00 p.m."
-    ],
-    "key_takeaways_es": [
-      "Horario de atención al usuario modificado para el 24 de diciembre de 2026.",
-      "El servicio cierra anticipadamente a las 2:00 p.m."
-    ],
-    "pdf_parsed": false,
-    "reason": "Internal agency administrative notice regarding operating hours, kept per strict instructions for agency notices.",
-    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307441/horario-24-de-diciembre-2026/"
-  },
-  {
     "id": "coljuegos_noticias-9e082a75",
     "detected_at": "2026-12-24T19:35:00+00:00",
     "source_id": "coljuegos_noticias",
@@ -60,6 +30,96 @@
     "pdf_parsed": false,
     "reason": "Official Coljuegos resolution directly regulating localized gaming machines (MET) reliability conditions and inventory deadlines.",
     "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307440/operadores-de-juegos-de-suerte-y-azar-localizados-conozcan-la-resolucion-20260033774-del-22122026/"
+  },
+  {
+    "id": "coljuegos_noticias-baloto-lp001-2026",
+    "detected_at": "2026-12-23T15:00:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Official Notice",
+    "doc_number": "Licitación Pública LP-001-2026",
+    "title": "Baloto Public Tender Notice — Licitación Pública LP-001-2026 (Aviso de Convocatoria Pública)",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307439/aviso-de-convocatoria-publica-licitacion-baloto/",
+    "impact_level": "medium",
+    "confidence": 1.0,
+    "summary_en": "Formal public call (Aviso de Convocatoria Pública) opening participation in the Baloto concession public tender (Licitación Pública LP-001-2026).",
+    "summary_es": "Aviso de Convocatoria Pública formal que abre la participación en la Licitación Pública LP-001-2026 para la concesión de Baloto.",
+    "deadlines_en": "Published December 23, 2026; consult Tender Notice PDF (idFile=312190) for full bidding schedule.",
+    "deadlines_es": "Publicado el 23 de diciembre de 2026; consultar PDF del Aviso de Convocatoria (idFile=312190) para el cronograma completo.",
+    "key_takeaways_en": [
+      "Formally opens the Baloto concession bidding process under Licitación Pública LP-001-2026.",
+      "Full tender notice PDF available at coljuegos.gov.co (idFile=312190)."
+    ],
+    "key_takeaways_es": [
+      "Abre formalmente el proceso de licitación para la concesión de Baloto bajo LP-001-2026.",
+      "PDF del aviso de convocatoria disponible en coljuegos.gov.co (idFile=312190)."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos public tender call for the Baloto national game concession.",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307439/aviso-de-convocatoria-publica-licitacion-baloto/"
+  },
+  {
+    "id": "coljuegos_noticias-baloto-observaciones-2026",
+    "detected_at": "2026-12-22T15:00:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Proyecto / Draft",
+    "doc_number": "Acuerdo 03 de 2026 (Respuesta a Observaciones)",
+    "title": "Baloto Regulation Amendment — Coljuegos Response to Stakeholder Comments",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307437/respuesta-a-observaciones/",
+    "impact_level": "medium",
+    "confidence": 1.0,
+    "summary_en": "Coljuegos published its formal responses to stakeholder observations on the draft modification to Acuerdo 03 de 2026 (updating Title 2 of Acuerdo 08 de 2020 covering Baloto).",
+    "summary_es": "Coljuegos publicó sus respuestas formales a las observaciones de los interesados sobre el proyecto de modificación al Acuerdo 03 de 2026 (Título 2 del Acuerdo 08 de 2020 sobre Baloto).",
+    "deadlines_en": "Published December 22, 2026; precedes final Board enactment of the amended Baloto regulation.",
+    "deadlines_es": "Publicado el 22 de diciembre de 2026; paso previo a la expedición final del reglamento modificado de Baloto.",
+    "key_takeaways_en": [
+      "Addresses industry comments submitted on the draft Baloto regulation amendment.",
+      "Updates Title 2 of Acuerdo 08 de 2020 / Acuerdo 03 de 2026."
+    ],
+    "key_takeaways_es": [
+      "Responde a los comentarios del sector sobre el proyecto de modificación del reglamento de Baloto.",
+      "Actualiza el Título 2 del Acuerdo 08 de 2020 / Acuerdo 03 de 2026."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos regulatory consultation response for Baloto game rules.",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307437/respuesta-a-observaciones/"
+  },
+  {
+    "id": "coljuegos_noticias-bextco-c2293-2026",
+    "detected_at": "2026-12-21T15:00:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Official Notice",
+    "doc_number": "Boletín No. 047 · Contrato C2293 de 2026",
+    "title": "New iGaming Operator Authorized — Bext.co (Quartzplay Colombia S.A.S., Contract C2293)",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307436/coljuegos-autoriza-la-entrada-en-operacion-de-bextco-una-nueva-plataforma-de-juegos-en-linea--coljuegos-autorizo-el-inicio-de-operaciones-de-bextco-una-nueva-plataforma-de-juegos-de-suerte-y-azar-por-in/",
+    "impact_level": "medium",
+    "confidence": 1.0,
+    "summary_en": "Coljuegos authorized Quartzplay Colombia S.A.S. to operate Bext.co under 3-year concession contract C2293 of 2026 covering slots, blackjack, bingo, sports betting, virtual games, roulette, instant-win, non-sporting real events, and live casino.",
+    "summary_es": "Coljuegos autorizó a Quartzplay Colombia S.A.S. la operación de Bext.co mediante el contrato de concesión C2293 de 2026 por 3 años, abarcando tragamonedas, blackjack, bingo, apuestas deportivas, virtuales, ruleta, juegos instantáneos, eventos reales no deportivos y casino en vivo.",
+    "deadlines_en": "Authorized December 21, 2026 for a 3-year concession term.",
+    "deadlines_es": "Autorizado el 21 de diciembre de 2026 por un término de concesión de 3 años.",
+    "key_takeaways_en": [
+      "Quartzplay Colombia S.A.S. licensed to operate Bext.co under Contract C2293 of 2026 (3-year term).",
+      "Authorized verticals include slots, live casino, sports betting, virtuals, bingo, roulette, blackjack, instant-win, and non-sporting real events."
+    ],
+    "key_takeaways_es": [
+      "Quartzplay Colombia S.A.S. autorizada para operar Bext.co bajo el Contrato C2293 de 2026 (3 años).",
+      "Verticales autorizados: tragamonedas, casino en vivo, apuestas deportivas, virtuales, bingo, ruleta, blackjack, instantáneos y eventos reales no deportivos."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official Coljuegos online gaming concession authorization (Boletín No. 047).",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307436/coljuegos-autoriza-la-entrada-en-operacion-de-bextco-una-nueva-plataforma-de-juegos-en-linea--coljuegos-autorizo-el-inicio-de-operaciones-de-bextco-una-nueva-plataforma-de-juegos-de-suerte-y-azar-por-in/"
   },
   {
     "id": "coljuegos_resoluciones-met-stage2-draft",

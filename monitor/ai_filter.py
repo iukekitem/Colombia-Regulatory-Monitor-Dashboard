@@ -268,7 +268,7 @@ Source Metadata:
 STRICT ANTI-FALSE-POSITIVE RULES:
 1. Mark is_relevant = FALSE for:
    - Navigation menus, institutional "about us" / FAQ / contact / accessibility pages, login links, or social media links.
-   - Layout/UI changes, cookie notices, footer timestamps, or generic homepage banners without substantive regulatory content.
+   - Layout/UI changes, cookie notices, footer timestamps, holiday/office-hours notices ("horario de atención", Christmas/holiday schedules), or generic homepage banners without substantive regulatory content.
    - On multi-sector portals (MinHacienda, Diario Oficial, SUIN-Juriscol, Función Pública, UIAF general), mark is_relevant = FALSE for unrelated sectors such as general national budget appropriations (Presupuesto General de la Nación), public debt, customs, agriculture, or non-gaming ministries.
 2. Mark is_relevant = TRUE for:
    - Finalized or draft (Proyecto) Coljuegos Resoluciones, Acuerdos, technical requirements (MET Stage I/II/III reliability, SCLM+, online gaming platforms, Baloto), CNJSA territorial lottery/Chance/Raspa & Listo acuerdos, UIAF/SARLAFT/SIREL circulars affecting gaming, or MinHacienda decrees affecting gaming/IVA.

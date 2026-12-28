@@ -56,13 +56,13 @@ sources:
     agency: "Coljuegos"
     schedule: "daily"
     type: "portal"
-    url: "https://www.coljuegos.gov.co/publicaciones/noticias/?tema=300007"
+    url: "https://www.coljuegos.gov.co/publicaciones/noticias/index.php"
     content_selectors:
       - "main"
       - "#content"
       - ".contenido"
       - "article"
-    notes: "Coljuegos announcements including public comment windows for draft resolutions and acuerdos."
+    notes: "Unfiltered Coljuegos official news feed covering resolutions, tenders, operator authorizations, and public comment windows."
 
   - id: cnjsa_disposiciones
     name: "CNJSA — Disposiciones Generales (Territorial Games)"
