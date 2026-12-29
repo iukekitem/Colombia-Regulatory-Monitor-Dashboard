@@ -574,7 +574,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         if not store.updates:
             print("[LATEST EMAIL] No verified updates found in docs/data/updates.json.")
             return 1
-        latest_batch = [VerifiedUpdate.model_validate(u) for u in store.updates[:5]]
+        latest_batch = [VerifiedUpdate.model_validate(u) for u in store.updates[:10]]
         sent, msg = send_email_digest(latest_batch, schedule="all")
         print(f"[LATEST EMAIL] {msg}")
         return 0 if sent else 1
