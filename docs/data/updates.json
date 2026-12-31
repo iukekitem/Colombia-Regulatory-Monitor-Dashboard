@@ -1,5 +1,35 @@
 [
   {
+    "id": "coljuegos_noticias-cb20b823",
+    "detected_at": "2026-12-31T20:36:00+00:00",
+    "source_id": "coljuegos_noticias",
+    "source_name": "Coljuegos — Official News & Draft Announcements",
+    "jurisdiction": "National · Coljuegos",
+    "agency": "Coljuegos",
+    "schedule": "daily",
+    "category": "Official Notice",
+    "doc_number": null,
+    "title": "En operación milimétrica Coljuegos realizó el último operativo del año, con un balance de 121 elementos ilegales incautados en la ciudad de Medellín.",
+    "url": "https://www.coljuegos.gov.co/publicaciones/307442/en-operacion-milimetrica-coljuegos-realizo-el-ultimo-operativo-del-ano-con-un-balance-de-121-elementos-ilegales-incautados-en-la-ciudad-de-medellin/",
+    "impact_level": "info",
+    "confidence": 0.95,
+    "summary_en": "Coljuegos conducted an enforcement raid in Medellín seizing 121 illegal gaming items, consisting of 80 localized electronic slot machines (MET) and 41 unauthorized sports betting elements operating outside the regulatory framework.",
+    "summary_es": "Coljuegos adelantó un operativo de fiscalización en Medellín incautando 121 elementos ilegales de juego, desglosados en 80 máquinas electrónicas tragamonedas (MET) y 41 elementos de apuestas deportivas no autorizados.",
+    "deadlines_en": null,
+    "deadlines_es": null,
+    "key_takeaways_en": [
+      "Enforcement operation in Medellín resulted in the seizure of 80 illegal MET slot machines and 41 sports betting units.",
+      "Demonstrates continued regulatory enforcement against unauthorized physical and sports betting operations in Antioquia."
+    ],
+    "key_takeaways_es": [
+      "Operativo de control en Medellín dejó como resultado la incautación de 80 máquinas tragamonedas (MET) y 41 terminales de apuestas deportivas ilegales.",
+      "Refleja el seguimiento estricto y combate frontal contra la operación no autorizada de juegos de suerte y azar en Antioquia."
+    ],
+    "pdf_parsed": false,
+    "reason": "Official enforcement notice reporting regulatory crackdowns and seizures of illegal localized slot machines and sports betting hardware.",
+    "item_key": "link:https://www.coljuegos.gov.co/publicaciones/307442/en-operacion-milimetrica-coljuegos-realizo-el-ultimo-operativo-del-ano-con-un-balance-de-121-elementos-ilegales-incautados-en-la-ciudad-de-medellin/"
+  },
+  {
     "id": "coljuegos_noticias-9e082a75",
     "detected_at": "2026-12-24T19:35:00+00:00",
     "source_id": "coljuegos_noticias",
