@@ -9,8 +9,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/documentos/200307/normatividad/",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 14,
@@ -25,8 +25,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/publicaciones/300452/normatividad/index.php",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 24,
@@ -41,8 +41,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/documentos/201317/resoluciones/",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 14,
@@ -57,8 +57,8 @@
       "type": "portal",
       "url": "https://www.coljuegos.gov.co/publicaciones/noticias/index.php",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 14,
@@ -73,8 +73,8 @@
       "type": "portal",
       "url": "https://cnjsa.coljuegos.gov.co/publicaciones/300680/disposiciones_generales_/",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
       "items_tracked": 30,
@@ -89,11 +89,11 @@
       "type": "portal",
       "url": "https://www.minhacienda.gov.co/decretos-2026",
       "status": "warning",
-      "last_checked": "2027-01-01T20:54:32+00:00",
-      "last_success": "2027-01-01T20:54:32+00:00",
+      "last_checked": "2027-01-02T18:58:57+00:00",
+      "last_success": "2027-01-02T18:58:57+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 19,
+      "items_tracked": 21,
       "error_message": "Direct fetch skipped (JS-only portal (0 static links extracted)); covered via Google News RSS + Gemini fallback."
     },
     "uiaf_cnjsa": {
@@ -105,8 +105,8 @@
       "type": "portal",
       "url": "https://www.uiaf.gov.co/sector/cnjsa",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:33+00:00",
-      "last_success": "2027-01-01T20:54:33+00:00",
+      "last_checked": "2027-01-02T19:00:04+00:00",
+      "last_success": "2027-01-02T19:00:04+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 10,
@@ -121,8 +121,8 @@
       "type": "portal",
       "url": "https://www.uiaf.gov.co/normativa-2",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:33+00:00",
-      "last_success": "2027-01-01T20:54:33+00:00",
+      "last_checked": "2027-01-02T19:00:04+00:00",
+      "last_success": "2027-01-02T19:00:04+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 90,
@@ -137,11 +137,11 @@
       "type": "portal",
       "url": "https://www.imprenta.gov.co/diario-oficial",
       "status": "warning",
-      "last_checked": "2027-01-01T20:54:33+00:00",
-      "last_success": "2027-01-01T20:54:33+00:00",
+      "last_checked": "2027-01-02T19:00:04+00:00",
+      "last_success": "2027-01-02T19:00:04+00:00",
       "http_status": 200,
       "ssl_fallback_used": false,
-      "items_tracked": 19,
+      "items_tracked": 21,
       "error_message": "Direct fetch skipped (JS-only portal (0 static links extracted)); covered via Google News RSS + Gemini fallback."
     },
     "suin_juriscol": {
@@ -153,11 +153,11 @@
       "type": "portal",
       "url": "https://www.suin-juriscol.gov.co/",
       "status": "warning",
-      "last_checked": "2027-01-01T20:54:35+00:00",
-      "last_success": "2027-01-01T20:54:35+00:00",
+      "last_checked": "2027-01-02T19:01:09+00:00",
+      "last_success": "2027-01-02T19:01:09+00:00",
       "http_status": null,
       "ssl_fallback_used": true,
-      "items_tracked": 19,
+      "items_tracked": 21,
       "error_message": "Direct fetch skipped (HTTP error: Server disconnected without sending a response.); covered via Google News RSS + Gemini fallback."
     },
     "funcion_publica_gestor": {
@@ -169,8 +169,8 @@
       "type": "portal",
       "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:38+00:00",
-      "last_success": "2027-01-01T20:54:38+00:00",
+      "last_checked": "2027-01-02T19:01:21+00:00",
+      "last_success": "2027-01-02T19:01:21+00:00",
       "http_status": 200,
       "ssl_fallback_used": true,
       "items_tracked": 26,
@@ -185,11 +185,11 @@
       "type": "web_search",
       "url": "https://www.mundovideo.com.co/",
       "status": "ok",
-      "last_checked": "2027-01-01T20:54:38+00:00",
-      "last_success": "2027-01-01T20:54:38+00:00",
+      "last_checked": "2027-01-02T19:01:21+00:00",
+      "last_success": "2027-01-02T19:01:21+00:00",
       "http_status": null,
       "ssl_fallback_used": false,
-      "items_tracked": 27,
+      "items_tracked": 28,
       "error_message": null
     }
   },
@@ -455,7 +455,9 @@
       "ad3dc1ea6b9e3c3e",
       "f1399733a6dea9d0",
       "d567ec8b77ac8d54",
-      "8f9fdb5c5cbe636c"
+      "8f9fdb5c5cbe636c",
+      "38bb1c4b04311c5f",
+      "3a9ead69200113fe"
     ],
     "imprenta_diario_oficial": [
       "0cabe0bce9a72905",
@@ -476,7 +478,9 @@
       "d4fe3bc748640738",
       "f1399733a6dea9d0",
       "d567ec8b77ac8d54",
-      "8f9fdb5c5cbe636c"
+      "8f9fdb5c5cbe636c",
+      "38bb1c4b04311c5f",
+      "3a9ead69200113fe"
     ],
     "suin_juriscol": [
       "0cabe0bce9a72905",
@@ -497,7 +501,9 @@
       "d4fe3bc748640738",
       "f1399733a6dea9d0",
       "d567ec8b77ac8d54",
-      "8f9fdb5c5cbe636c"
+      "8f9fdb5c5cbe636c",
+      "38bb1c4b04311c5f",
+      "f22e641182d30fde"
     ],
     "colombia_gaming_news_search": [
       "db994cf9828000bb",
@@ -526,7 +532,8 @@
       "dd2a35f533ebc34b",
       "860d3fbece8404d2",
       "dbe52ef5324e1803",
-      "604376c9b064b4d2"
+      "604376c9b064b4d2",
+      "f1399733a6dea9d0"
     ]
   }
 }
